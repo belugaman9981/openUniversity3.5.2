@@ -33,3 +33,8 @@ for url in urlArray:
         fileName = pic.split('/')[-1]
         pic = 'https:' + pic
         print(pic)
+        picres = req.get(url= pic, headers= headers)
+        
+        with open(str(headName) + '/' + fileName, 'wb') as f:
+            f.write(picres.content)
+            
