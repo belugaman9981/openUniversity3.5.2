@@ -24,4 +24,3 @@ def get_picture(picUrl):
 
 def downloadPics(htmlPic, headName):
     
-    
